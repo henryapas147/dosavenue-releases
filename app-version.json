@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "1.1.27",
+  "versionCode": 39,
+  "versionName": "1.1.28",
   "apk": "DosAvenuePOS.apk",
-  "notes": "New Inventory & Sales setting controls whether POS cashiers may add products showing OUT to the cart (default preserves current behavior). Inventory setting works with online settings and the standalone local mirror. Includes the v1.1.26 recipe, mobile layout, payment-method, notification, fund-account, and recipe-UOM fixes."
+  "notes": "Physical count rework: details form first (date, counted-by, location, count type, notes), per-line reasons, explicit batch POST instead of per-line auto-post. New COUNT VARIANCE report tab. Two-choice void flow: choose whether to refund the payment and whether to restock inventory. Stock adjustments now require selecting a batch. X/Z report separates cash in and cash out. Shift cards responsive with Beginning Cash. Order claim ticket uses letter prefix (#A-0001) and order numbers no longer repeat past 9999. Recipe quantity autosaves on field exit with UOM display and selection in ingredient rows. Waste report excludes corrections and count entries; count variance computes direction correctly."
 }
