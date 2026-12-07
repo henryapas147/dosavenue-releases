@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "1.1.29",
+  "versionCode": 41,
+  "versionName": "1.1.30",
   "apk": "DosAvenuePOS.apk",
-  "notes": "Tablet-first POS layout: portrait and landscape both fully usable — landscape tablets now get a side cart panel, cart scales with display width, category rail replaced by a horizontal chip strip, 3 product columns from 1440px up. Every form field now shows a persistent floating label. Payment screen: on-screen numpad on portrait tablets, quick-tender chips computed from amount due, animated change amount. Modal dialogs, product tiles and add-to-cart confirmations now animate. Lock screen scrolls on small devices; payment panes scroll so CHARGE is always reachable. Stock movement log shows purchase receipts, signed quantities and peso values, and groups order deductions under their order number. COGS fix: stock consumed at zero cost now falls back to product base cost so P&L no longer reports ₱0 cost of goods."
+  "notes": "Resilient in-app updater: downloads now try every reachable mirror — GitHub release, raw repo, and the store server — plus versioned and unversioned APK copies, instead of a single URL that fails when one host is blocked. Includes everything in v1.1.29: tablet-first POS layout for portrait and landscape, persistent field labels, payment numpad and quick tenders, animations, stock movement log grouped by order, and the COGS base-cost fallback."
 }
