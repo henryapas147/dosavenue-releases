@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "1.1.28",
+  "versionCode": 40,
+  "versionName": "1.1.29",
   "apk": "DosAvenuePOS.apk",
-  "notes": "Physical count rework: details form first (date, counted-by, location, count type, notes), per-line reasons, explicit batch POST instead of per-line auto-post. New COUNT VARIANCE report tab. Two-choice void flow: choose whether to refund the payment and whether to restock inventory. Stock adjustments now require selecting a batch. X/Z report separates cash in and cash out. Shift cards responsive with Beginning Cash. Order claim ticket uses letter prefix (#A-0001) and order numbers no longer repeat past 9999. Recipe quantity autosaves on field exit with UOM display and selection in ingredient rows. Waste report excludes corrections and count entries; count variance computes direction correctly."
+  "notes": "Tablet-first POS layout: portrait and landscape both fully usable — landscape tablets now get a side cart panel, cart scales with display width, category rail replaced by a horizontal chip strip, 3 product columns from 1440px up. Every form field now shows a persistent floating label. Payment screen: on-screen numpad on portrait tablets, quick-tender chips computed from amount due, animated change amount. Modal dialogs, product tiles and add-to-cart confirmations now animate. Lock screen scrolls on small devices; payment panes scroll so CHARGE is always reachable. Stock movement log shows purchase receipts, signed quantities and peso values, and groups order deductions under their order number. COGS fix: stock consumed at zero cost now falls back to product base cost so P&L no longer reports ₱0 cost of goods."
 }
