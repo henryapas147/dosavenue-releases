@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "1.1.30",
+  "versionCode": 42,
+  "versionName": "1.1.31",
   "apk": "DosAvenuePOS.apk",
-  "notes": "Resilient in-app updater: downloads now try every reachable mirror — GitHub release, raw repo, and the store server — plus versioned and unversioned APK copies, instead of a single URL that fails when one host is blocked. Includes everything in v1.1.29: tablet-first POS layout for portrait and landscape, persistent field labels, payment numpad and quick tenders, animations, stock movement log grouped by order, and the COGS base-cost fallback."
+  "notes": "UOM conversion overhaul: conversions work in both directions — type them as you think (1000 ml = 1 L or 1 pack = 100 pcs) — and pack sizes can vary per delivery with an always-editable factor at receiving. Base UOM is now required on products, and conversion editing works offline. Responsive variant and choice dialogs with fixed footer buttons at every screen size. Cash denomination counting on the opening shift, with phone keyboard fixes. Crash fix when closing a shift, no default product type, clearer recipe availability labels."
 }
