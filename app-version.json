@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "1.1.34",
+  "versionCode": 46,
+  "versionName": "1.1.35",
   "apk": "DosAvenuePOS.apk",
-  "notes": "Fund management overhaul: accounts are fully customizable - create as many GCash/Maya/bank/petty-cash accounts as you need, link each to the payment methods whose sales should accrue to it (card payments finally land in a fund), edit details, deactivate or delete cleanly. Per-account fund in/out for owner draws, capital injections and other income or costs - each classified so profit stays honest. Transfers now carry provider fees and reference numbers; the fee books as an expense automatically. Reconciliation asks what a variance represents (owner withdrawal, unrecorded expense, unexplained) so missing money no longer vanishes - unexplained shortages surface in P&L. New FUNDS report under Finance: per-account movement summary, bank-statement transaction history with running balances, and reconciliation status. Reports are grouped in Manage - Sales, Finance, Inventory, Staff - no more 18-tab strip. Responsive fixes throughout: report tables scale correctly on large tablets, fund forms are touch-sized. Refunds now count when they happen instead of rewriting past reports."
+  "notes": "Hotfix for offline operation: the Fund Management report no longer fails when a tablet is offline or the server is unreachable - a table-name mistake in the on-device database code broke every ledger query in local mode. Stock purchases can now be funded from any registered fund account when offline (custom wallets like a second GCash or a bank account were wrongly rejected, only the old built-in sources worked). Everything else is unchanged from 1.1.34: customizable fund accounts with payment-method linking, per-account fund in/out, transfer fees and references, reconciliation variance classification, the FUNDS report, grouped reports in Manage, and the responsive tablet fixes."
 }
