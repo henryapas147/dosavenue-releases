@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "1.1.35",
+  "versionCode": 47,
+  "versionName": "1.1.36",
   "apk": "DosAvenuePOS.apk",
-  "notes": "Hotfix for offline operation: the Fund Management report no longer fails when a tablet is offline or the server is unreachable - a table-name mistake in the on-device database code broke every ledger query in local mode. Stock purchases can now be funded from any registered fund account when offline (custom wallets like a second GCash or a bank account were wrongly rejected, only the old built-in sources worked). Everything else is unchanged from 1.1.34: customizable fund accounts with payment-method linking, per-account fund in/out, transfer fees and references, reconciliation variance classification, the FUNDS report, grouped reports in Manage, and the responsive tablet fixes."
+  "notes": "Reports in standalone mode are now live like they are online. Before, an offline tablet only refreshed reports every 15 seconds no matter what happened; now the device database tracks a change counter on every write - sales, expenses, sessions, transfers, receipts - and reports refresh within seconds of anything changing, exactly like the web and server-connected experience. Includes the 1.1.35 offline hotfix: the FUNDS report works without the server, and stock purchases can be funded from any registered fund account offline."
 }
